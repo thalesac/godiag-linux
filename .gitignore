@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+*.dll
+*.exe
+*.sys
+*.inf
+*.cab
+*.bin
+capture.bin
